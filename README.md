@@ -9,6 +9,8 @@ This project performs **gene expression analysis** to identify genes that are di
 The notebook explores gene expression patterns in neuronal cell populations to detect potential biomarkers for Alzheimer's disease.  
 By comparing clusters of healthy and affected individuals, the analysis identifies genes with the most significant differences in expression levels.
 
+A presentation baed on this project can be found here: https://docs.google.com/presentation/d/1QQA53TNse5Zj5LnLgpLwAFMxvzn_2e0J2vLEmdZmahs/edit?usp=sharing
+
 Key findings include:
 - **RPL24P4** as highly expressed in the cluster of **healthy individuals**
 - **SNORD116 family genes** as highly expressed in the cluster of **Alzheimer’s patients**
